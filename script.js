@@ -1,0 +1,1 @@
+function login(){alert('Login Successful');window.location='upload.html';}
